@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.div {
+  height: 50px;
+  background-color: black;
+  color: aliceblue;
+  display: flex;
+  justify-content: space-between;
+
+  font-family: "Courier New", Courier, monospace;
+}
+h2 {
+  margin-right: 300px;
+  margin-left: 29px;
+  margin-top: 15px;
+}
+nav {
+  color: #fff;
+
+  position: absolute;
+  left: 800px;
+  flex-direction: row;
+  margin-top: 18px;
+}
+ul {
+  display: flex;
+  justify-content: space-between;
+}
+ul li {
+  text-decoration: none;
+  list-style: none;
+  padding-left: 30px;
+  cursor: pointer;
+}
+.input {
+  border: none;
+  text-align: center;
+  width: 250px;
+  height: 30px;
+  margin-top: 10px;
+  margin-right: 10px;
+}
+button {
+  height: 30px;
+  margin-top: 10px;
+  width: 100px;
+  cursor: pointer;
+}
+.CardCtr {
+  width: 150px;
+  background-color: #232333;
+  color: #fff;
+}
